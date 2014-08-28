@@ -8,3 +8,13 @@ To get the list of available options, simply run the executable from the command
 anaximander --help
 ```
 
+# Flag list
+This list is not likely to be comprehensive, but should cover the basic.
+
+* ```--config=FILE``` Specify a [configuration file path](config_file).  See note about paths.
+  Allows setting a custom path to the configuration file, such as:
+  Linux:
+  ```
+anaximander.sh --config=/etc/anaximander/anaximander.json
+```
+* ```--gettiles```  Request the system to download tiles from the region servers.
