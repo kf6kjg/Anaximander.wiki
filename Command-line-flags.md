@@ -9,7 +9,7 @@ anaximander --help
 ```
 
 # Flag list
-This list is not likely to be comprehensive, but should cover the basic.
+This list is not likely to be comprehensive, but should cover the basics.  Use the ```--help``` flag to list all the available options.
 
 * ```--config=FILE``` Specify a [configuration file path](config_file).  See note about paths.
   Allows setting a custom path to the configuration file, such as:
@@ -26,3 +26,19 @@ anaximander.sh --config=/etc/anaximander/anaximander.json
 anaximander.bat --config=/etc/anaximander/anaximander.json
 ```
 * ```--gettiles```  Request the system to download tiles from the region servers.
+  This causes Anaximander to download the region map images from the region servers as the first step in its process.  These are downloaded in parallel, so multiple region's are downloaded at the same time, resulting in drastic speedups vs a sequential download.  The location they are downloaded to is the ```new_tile_path``` - specified in the configuration file.
+
+# Logging to a file
+You will note that there's no parameter for setting a log file.  This is partly lazyness, partly because all operating systems provide a simple mechanism for redirecting output to disk:
+
+Linux:
+
+```
+anaximander.sh > /path/to/log/file
+```
+
+Windows:
+
+```
+anaximander.bat > C:\path\to\log\file
+```
