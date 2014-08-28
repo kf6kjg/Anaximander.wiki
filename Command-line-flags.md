@@ -14,6 +14,7 @@ This list is not likely to be comprehensive, but should cover the basic.
 * ```--config=FILE``` Specify a [configuration file path](config_file).  See note about paths.
   Allows setting a custom path to the configuration file, such as:
   Linux:
+  
   ```
 anaximander.sh --config=/etc/anaximander/anaximander.json
 ```
