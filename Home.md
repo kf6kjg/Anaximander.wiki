@@ -7,5 +7,5 @@ Welcome to the Anaximander wiki!
 * [Configuration file](Configuration file) - eg: "anaximander.json"
 
 # Installation
-* [Microsoft Windows](install-win)
-* [Linux](install-lin)
+* [Microsoft Windows](Installation - Windows)
+* [Linux](Installation - Linux)
