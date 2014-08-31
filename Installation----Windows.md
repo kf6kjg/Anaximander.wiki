@@ -42,3 +42,6 @@ Any route you choose, you will need to edit the `etc\anaximander.json` file:
 * Add path keys to provide the paths to where you want the files located.
 * Adjust other parameters as needed.
 
+
+And then do some permissions cleanup:
+* Adjust file permissions on `etc\anaximander.json` to the minimum needed: the anaximander process only needs read permission, and the world should have no access - after all, your database password is in there in plain text!
