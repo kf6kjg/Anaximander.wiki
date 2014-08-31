@@ -10,7 +10,7 @@ Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer
 2. Execute `build.bat` (preferably with the Command Prompt)
 3. If a Windows Explorer window opens and a message pops up, follow the instructions then repeat step 2.
 4. Edit the `database_connection` value in `etc/anaximander.json` to match your test MySQL database.
-5. Test the resulting `anaximander.exe` with the Windows Command Prompt.
+5. Test the resulting `anaximander.bat` with the Windows Command Prompt.
 6. After a successful test, follow the deployment procedure below.
 
 [dmd]: http://dlang.org/dmd-windows.html
