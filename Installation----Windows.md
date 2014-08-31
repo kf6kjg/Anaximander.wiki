@@ -25,7 +25,7 @@ Binary packages may be downloaded from the [releases page][releases].
 1. Download a binary package from the [releases page][releases].
 2. Once downloaded extract from the zip file to a testing location.
 3. Edit the `database_connection` value in `etc/anaximander.json` to match your test MySQL database.
-4. Test the resulting `anaximander.exe` with the Windows Command Prompt.
+4. Test the resulting `anaximander.bat` with the Windows Command Prompt.
 5. After a successful test, follow the deployment procedure below.
 
 # Deployment
