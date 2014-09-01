@@ -44,4 +44,10 @@ Any route you choose, you will need to edit the `etc\anaximander.json` file:
 
 
 And then do some permissions cleanup:
+
 * Adjust file permissions on `etc\anaximander.json` to the minimum needed: the anaximander process only needs read permission, and the world should have no access - after all, your database password is in there in plain text!
+
+
+For how to set up the map server and the grid to use it, check out the [examples][]!
+
+[examples]: https://github.com/kf6kjg/Anaximander/tree/master/examples
