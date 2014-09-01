@@ -8,7 +8,7 @@ By default the configuration file is stored in the ```etc``` folder of the insta
 
 # Configuration keys
 | Key | Default Value | Optional/Required | Purpose | Example |
-| -- | -- | -- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | database_connection | "" | REQUIRED | The database connection string | `host=SERVER;port=3306;user=USERNAME;pwd=PASSWORD;db=DATABASE` |
 | highest_zoom_level | 8 | optional | Maximum zoom level that will be generated, with the first (1) being the region tiles. |
 | map_tile_path | "../maptiles" | optional | Path to the folder where the tiles are stored for delivery to the clients. | "/srv/worldmap/wwwroot" |
