@@ -34,11 +34,11 @@ You will note that there's no parameter for setting a log file.  This is partly 
 Linux:
 
 ```
-anaximander.sh >> /path/to/log/file
+anaximander.sh >> /path/to/log/file 2>&1
 ```
 
 Windows:
 
 ```
-anaximander.bat >> C:\path\to\log\file
+anaximander.bat 1>> C:\path\to\log\file 2>&1
 ```
