@@ -9,3 +9,5 @@ Welcome to the Anaximander wiki!
 # Installation
 * [Microsoft Windows](Installation----Windows)
 * [Linux](Installation----Linux)
+
+Be sure to check out the [examples folder](https://github.com/kf6kjg/Anaximander/tree/master/examples) for how to set up a file server to feed the results to the viewer.
