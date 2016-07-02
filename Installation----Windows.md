@@ -7,11 +7,13 @@ System specifications:
 Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer. Requires [dmd 2.066][] to be on the PATH, and Visual Studio 2013.
 
 1. Clone repository (or download source archive)
-2. Execute `build.bat` (preferably with the Command Prompt)
+2. Execute `build.bat` (preferably with the Visual Studio Developer Command Prompt)
 3. If a Windows Explorer window opens and a message pops up, follow the instructions then repeat step 2.
 4. Edit the `database_connection` value in `etc/anaximander.json` to match your test MySQL database.
 5. Test the resulting `anaximander.bat` with the Windows Command Prompt.
 6. After a successful test, follow the deployment procedure below.
+
+When the ImageMagick library is downloaded it takes several steps.  Be sure to follow the displayed instructions carefully.
 
 [dmd 2.066]: http://downloads.dlang.org/releases/2.x/2.066.1/
 
