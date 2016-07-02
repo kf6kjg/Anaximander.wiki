@@ -4,7 +4,7 @@ System specifications:
 * A fast disk.
 
 # From source
-Requires wget, unzip, and dmd to all be on the PATH.
+Requires wget, unzip, and dmd 2.066 to all be on the PATH.
 
 1. Clone repository (or download source archive)
 2. Install requirements: (If you skip this step the build script will tell you how to continue.)
