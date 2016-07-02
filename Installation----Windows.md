@@ -4,7 +4,7 @@ System specifications:
 * A fast disk.
 
 # From source
-Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer. Requires [dmd 2.066][] to be on the PATH.
+Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer. Requires [dmd 2.066][] to be on the PATH, and Visual Studio 2013.
 
 1. Clone repository (or download source archive)
 2. Execute `build.bat` (preferably with the Command Prompt)
