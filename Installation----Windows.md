@@ -4,7 +4,7 @@ System specifications:
 * A fast disk.
 
 # From source
-Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer. Requires [dmd][] to be on the PATH.
+Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer. Requires [dmd 2.066][] to be on the PATH.
 
 1. Clone repository (or download source archive)
 2. Execute `build.bat` (preferably with the Command Prompt)
@@ -13,7 +13,7 @@ Requires Windows 7 or newer due to dependency on Microsoft PowerShell 2 or newer
 5. Test the resulting `anaximander.bat` with the Windows Command Prompt.
 6. After a successful test, follow the deployment procedure below.
 
-[dmd]: http://downloads.dlang.org/releases/2.x/
+[dmd]: http://downloads.dlang.org/releases/2.x/2.066.1/
 
 # From binary package
 Understand that the binary packages are produced by a home computer and are provided in good faith, but still - like all binary packages - carry some risk of malware.  If you want to be certain no malware is accidentally installed, compile from source. (This is one of those `you accept liability for damages from downloading and running this software, including but not limited to the software causing your CPU to explode, the hard drive to dance, the cat to be electrocuted, yada, yada,` standard EULA-type things...)
