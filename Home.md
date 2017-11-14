@@ -1,5 +1,7 @@
 Welcome to the Anaximander wiki!
 
+Please note that Anaximander has been retired in favor of [Anaximander 2](https://github.com/kf6kjg/Anaximander2) which has been built from scratch in C#.  While I love the idea behind D, I don't like having "minor" revisions to the language break libraries.
+
 (TODO: Write about what it is, the origin of the name, &c.)
 
 # Documentation
